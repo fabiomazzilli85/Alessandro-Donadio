@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alessandro Donadio - Psicoterapeuta ad orientamento Cognitivo-Comportamentale. Terapia individuale e di coppia, online e in presenza. Torino, Piemonte.">
+    <meta name="keywords" content="psicoterapeuta, psicologia, terapia cognitivo-comportamentale, Torino, ansia, depressione, terapia di coppia">
+    <meta name="author" content="Alessandro Donadio">
+    <title>Alessandro Donadio | Psicoterapeuta Cognitivo-Comportamentale</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#7C9885',
+                        secondary: '#B5C9A9',
+                        accent: '#E8DCC8',
+                        neutral: '#F5F5F0',
+                        dark: '#2C3E3F'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="smooth-scroll bg-neutral text-dark antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50" id="header">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                    <span class="text-white font-bold text-xl">AD</span>
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold text-dark">Alessandro Donadio</h1>
+                    <p class="text-xs text-gray-600">Psicoterapeuta</p>
+                </div>
+            </div>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex space-x-8 items-center">
+                <li><a href="#home" class="text-dark hover:text-primary transition">Home</a></li>
+                <li><a href="#chi-sono" class="text-dark hover:text-primary transition">Chi sono</a></li>
+                <li><a href="#aree-intervento" class="text-dark hover:text-primary transition">Aree di intervento</a></li>
+                <li><a href="#percorsi" class="text-dark hover:text-primary transition">Percorsi</a></li>
+                <li><a href="#contatti" class="text-dark hover:text-primary transition">Contatti</a></li>
+            </ul>
+
+            <a href="#contatti" class="hidden md:block bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-full font-medium transition shadow-md hover:shadow-lg">
+                Prenota consulenza
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-dark focus:outline-none" aria-label="Menu">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <ul class="flex flex-col space-y-2 px-4 py-4">
+                <li><a href="#home" class="block py-2 text-dark hover:text-primary transition">Home</a></li>
+                <li><a href="#chi-sono" class="block py-2 text-dark hover:text-primary transition">Chi sono</a></li>
+                <li><a href="#aree-intervento" class="block py-2 text-dark hover:text-primary transition">Aree di intervento</a></li>
+                <li><a href="#percorsi" class="block py-2 text-dark hover:text-primary transition">Percorsi</a></li>
+                <li><a href="#contatti" class="block py-2 text-dark hover:text-primary transition">Contatti</a></li>
+                <li><a href="#contatti" class="block bg-primary text-white px-6 py-2.5 rounded-full text-center font-medium">Prenota consulenza</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 md:pt-32 pb-16 md:pb-24 bg-gradient-to-br from-neutral to-accent/30">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1 space-y-6">
+                    <div class="inline-block bg-primary/10 text-primary px-4 py-1.5 rounded-full text-sm font-medium">
+                        Psicoterapeuta ad orientamento Cognitivo-Comportamentale
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-dark leading-tight">
+                        Alessandro Donadio
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-700 leading-relaxed">
+                        Psicoterapia Cognitivo-Comportamentale per individui e coppie
+                    </p>
+                    <p class="text-gray-600 text-lg">
+                        Accompagno persone e coppie nel loro percorso di crescita e benessere psicologico, con empatia e professionalità.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="#contatti" class="bg-primary hover:bg-primary/90 text-white px-8 py-3.5 rounded-full font-medium transition shadow-lg hover:shadow-xl text-center">
+                            Prenota una consulenza
+                        </a>
+                        <a href="#chi-sono" class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3.5 rounded-full font-medium transition text-center">
+                            Scopri di più
+                        </a>
+                    </div>
+                </div>
+                <div class="flex-1 flex justify-center">
+                    <div class="relative w-80 h-80 md:w-96 md:h-96">
+                        <div class="absolute inset-0 bg-primary/20 rounded-full blur-3xl"></div>
+                        <div class="relative w-full h-full bg-gradient-to-br from-primary/30 to-secondary/30 rounded-full flex items-center justify-center border-4 border-white shadow-2xl">
+                            <i class="fas fa-user-tie text-9xl text-primary/40"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chi sono Section -->
+    <section id="chi-sono" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-8 text-center">Chi sono</h2>
+                <div class="space-y-6 text-gray-700 text-lg leading-relaxed">
+                    <p>
+                        Sono Alessandro Donadio, psicologo e psicoterapeuta ad orientamento Cognitivo-Comportamentale. Lavoro come psicologo dal 2019, accompagnando individui e coppie nel loro percorso di crescita personale e benessere psicologico.
+                    </p>
+                    <p>
+                        Ho conseguito la Laurea in Psicologia Clinica presso l'Università degli Studi di Torino con votazione 110/110 e sono iscritto all'Ordine degli Psicologi della Regione Piemonte con il numero 8940.
+                    </p>
+                    <p>
+                        Nel mio lavoro mi impegno ad offrire uno spazio di ascolto empatico e non giudicante, utilizzando tecniche evidence-based della terapia cognitivo-comportamentale per aiutare le persone a superare difficoltà emotive e comportamentali.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6 mt-12">
+                    <div class="bg-neutral p-6 rounded-2xl text-center">
+                        <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-graduation-cap text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-dark mb-2">Formazione</h3>
+                        <p class="text-gray-600 text-sm">Laurea in Psicologia Clinica<br>Università di Torino<br>110/110</p>
+                    </div>
+                    <div class="bg-neutral p-6 rounded-2xl text-center">
+                        <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-certificate text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-dark mb-2">Iscrizione</h3>
+                        <p class="text-gray-600 text-sm">Ordine degli Psicologi<br>Regione Piemonte<br>N. 8940</p>
+                    </div>
+                    <div class="bg-neutral p-6 rounded-2xl text-center">
+                        <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-briefcase text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-dark mb-2">Esperienza</h3>
+                        <p class="text-gray-600 text-sm">Psicologo professionista<br>dal 2019<br>6+ anni</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aree di intervento Section -->
+    <section id="aree-intervento" class="py-16 md:py-24 bg-neutral">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Aree di intervento</h2>
+                <p class="text-gray-600 text-lg">
+                    Offro supporto psicologico qualificato per diverse aree di difficoltà, con un approccio personalizzato e basato sull'evidenza scientifica.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+                <!-- Area cards -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-users text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Difficoltà relazionali e familiari</h3>
+                    <p class="text-gray-600 text-sm">Supporto per gestire conflitti e migliorare le dinamiche relazionali in famiglia.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-baby text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Sostegno alla genitorialità</h3>
+                    <p class="text-gray-600 text-sm">Accompagnamento per genitori che affrontano sfide educative e relazionali con i figli.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-shopping-cart text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Dipendenze comportamentali</h3>
+                    <p class="text-gray-600 text-sm">Trattamento per dipendenze da relazioni, shopping compulsivo e gioco d'azzardo.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-pills text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Dipendenza da sostanze</h3>
+                    <p class="text-gray-600 text-sm">Percorsi di supporto per superare dipendenze da sostanze stupefacenti e alcol.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-utensils text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Difficoltà legate all'alimentazione</h3>
+                    <p class="text-gray-600 text-sm">Supporto per disturbi alimentari e problematiche legate al rapporto con il cibo.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-head-side-cough text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Difficoltà psicosomatiche</h3>
+                    <p class="text-gray-600 text-sm">Gestione di sintomi fisici con componente psicologica significativa.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-heartbeat text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Ansia per la salute e ipocondria</h3>
+                    <p class="text-gray-600 text-sm">Trattamento delle preoccupazioni eccessive e irrazionali sulla propria salute.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-hand-holding-medical text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Gestione comportamenti autolesivi</h3>
+                    <p class="text-gray-600 text-sm">Supporto specializzato per comprendere e superare l'autolesionismo.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-hospital text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Difficoltà legate alla salute fisica</h3>
+                    <p class="text-gray-600 text-sm">Accompagnamento psicologico durante malattie proprie o di persone care.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-puzzle-piece text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Sostegno per autismo</h3>
+                    <p class="text-gray-600 text-sm">Supporto a persone nello spettro autistico e ai loro familiari.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-brain text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Difficoltà legate all'ansia</h3>
+                    <p class="text-gray-600 text-sm">Gestione di stati ansiosi generalizzati e preoccupazioni eccessive.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-exclamation-triangle text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Attacchi di panico e ansia acuta</h3>
+                    <p class="text-gray-600 text-sm">Trattamento efficace per disturbi da attacchi di panico e ansia intensa.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-sync text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Disturbo ossessivo-compulsivo</h3>
+                    <p class="text-gray-600 text-sm">Trattamento specializzato per ossessioni e compulsioni con tecniche evidence-based.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-spa text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Gestione dello stress</h3>
+                    <p class="text-gray-600 text-sm">Tecniche per affrontare e ridurre lo stress quotidiano e lavorativo.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-cloud-rain text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Depressione e difficoltà dell'umore</h3>
+                    <p class="text-gray-600 text-sm">Trattamento per stati depressivi e oscillazioni dell'umore.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-spider text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Paure irrazionali e fobie</h3>
+                    <p class="text-gray-600 text-sm">Superamento di fobie specifiche con tecniche di esposizione graduale.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-venus-mars text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Difficoltà legate alla sessualità</h3>
+                    <p class="text-gray-600 text-sm">Supporto per problematiche sessuali e affettive individuali e di coppia.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-rainbow text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Difficoltà nella sfera LGBTQIA+</h3>
+                    <p class="text-gray-600 text-sm">Spazio sicuro e accogliente per tematiche legate all'identità e orientamento.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-heart text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Terapia di coppia</h3>
+                    <p class="text-gray-600 text-sm">Percorsi per migliorare la comunicazione e risolvere conflitti di coppia.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-star text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Miglioramento dell'autostima</h3>
+                    <p class="text-gray-600 text-sm">Percorsi per rafforzare l'autostima e la fiducia in se stessi.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-seedling text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Percorsi di crescita personale</h3>
+                    <p class="text-gray-600 text-sm">Sviluppo di consapevolezza e realizzazione del proprio potenziale.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-briefcase text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Difficoltà nella sfera lavorativa</h3>
+                    <p class="text-gray-600 text-sm">Gestione di stress lavorativo, burnout e difficoltà professionali.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-globe text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark text-lg mb-2">Sfide psicologiche legate all'espatrio</h3>
+                    <p class="text-gray-600 text-sm">Supporto durante il processo di adattamento in un nuovo paese.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Percorsi e modalità Section -->
+    <section id="percorsi" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Percorsi e modalità</h2>
+                <p class="text-gray-600 text-lg">
+                    Offro percorsi personalizzati adattati alle tue esigenze, sia in presenza che online.
+                </p>
+            </div>
+
+            <div class="max-w-5xl mx-auto space-y-6">
+                <div class="bg-gradient-to-r from-primary/5 to-secondary/5 p-8 rounded-2xl">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-comments text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-dark mb-2">Colloquio iniziale</h3>
+                            <p class="text-gray-700 mb-3">
+                                Il primo incontro è dedicato alla conoscenza reciproca e alla comprensione delle tue difficoltà. Insieme definiremo obiettivi terapeutici chiari e un piano d'intervento personalizzato.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-white px-3 py-1 rounded-full text-sm text-gray-600"><i class="fas fa-clock mr-1"></i> 50 minuti</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm text-gray-600"><i class="fas fa-video mr-1"></i> Online/Presenza</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-primary/5 to-secondary/5 p-8 rounded-2xl">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-user text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-dark mb-2">Terapia individuale</h3>
+                            <p class="text-gray-700 mb-3">
+                                Percorsi personalizzati di psicoterapia cognitivo-comportamentale per affrontare difficoltà emotive, comportamentali e relazionali. La durata varia in base agli obiettivi, tipicamente da alcuni mesi a un anno.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-white px-3 py-1 rounded-full text-sm text-gray-600"><i class="fas fa-clock mr-1"></i> 50 minuti</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm text-gray-600"><i class="fas fa-calendar mr-1"></i> Settimanale/Quindicinale</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm text-gray-600"><i class="fas fa-video mr-1"></i> Online/Presenza</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-primary/5 to-secondary/5 p-8 rounded-2xl">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-heart text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-dark mb-2">Terapia di coppia</h3>
+                            <p class="text-gray-700 mb-3">
+                                Percorsi per coppie che desiderano migliorare la comunicazione, risolvere conflitti o affrontare momenti di crisi. Focus sul rafforzamento del legame e lo sviluppo di strategie costruttive.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-white px-3 py-1 rounded-full text-sm text-gray-600"><i class="fas fa-clock mr-1"></i> 60-75 minuti</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm text-gray-600"><i class="fas fa-calendar mr-1"></i> Quindicinale</span>
+                                <span class="bg-white px-3 py-1 rounded-full text-sm text-gray-600"><i class="fas fa-video mr-1"></i> Online/Presenza</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-5xl mx-auto mt-12 grid md:grid-cols-2 gap-6">
+                <div class="bg-neutral p-6 rounded-2xl">
+                    <h4 class="font-semibold text-dark text-lg mb-3 flex items-center gap-2">
+                        <i class="fas fa-shield-alt text-primary"></i>
+                        Privacy e riservatezza
+                    </h4>
+                    <p class="text-gray-600">
+                        Tutti i colloqui sono coperti dal segreto professionale. I tuoi dati personali sono trattati nel rispetto del GDPR e della normativa sulla privacy.
+                    </p>
+                </div>
+
+                <div class="bg-neutral p-6 rounded-2xl">
+                    <h4 class="font-semibold text-dark text-lg mb-3 flex items-center gap-2">
+                        <i class="fas fa-euro-sign text-primary"></i>
+                        Tariffe e pagamenti
+                    </h4>
+                    <p class="text-gray-600">
+                        Le tariffe vengono concordate durante il primo colloquio. È possibile richiedere fattura e detrarre le spese sanitarie secondo normativa fiscale vigente.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonianze Section -->
+    <section id="testimonianze" class="py-16 md:py-24 bg-gradient-to-br from-primary/5 to-secondary/5">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Testimonianze</h2>
+                <p class="text-gray-600 text-lg">
+                    L'esperienza di chi ha intrapreso un percorso di crescita personale.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Un professionista empatico e competente. Mi ha aiutato a superare un periodo molto difficile con strumenti concreti e sostegno costante."
+                    </p>
+                    <p class="text-sm text-gray-500">— Maria, 34 anni</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Grazie al percorso di terapia di coppia siamo riusciti a ritrovare l'armonia. Consiglio vivamente il Dott. Donadio."
+                    </p>
+                    <p class="text-sm text-gray-500">— Luca e Sofia</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Un percorso che mi ha cambiato la vita. Ho imparato a gestire l'ansia e a vivere con maggiore serenità."
+                    </p>
+                    <p class="text-sm text-gray-500">— Giovanni, 28 anni</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contatti Section -->
+    <section id="contatti" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Contatti e prenotazioni</h2>
+                <p class="text-gray-600 text-lg">
+                    Compila il form per richiedere una consulenza o contattami direttamente.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <!-- Contact Form -->
+                <div class="bg-neutral p-8 rounded-2xl">
+                    <h3 class="text-xl font-semibold text-dark mb-6">Richiedi una consulenza</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="nome" class="block text-sm font-medium text-gray-700 mb-1">Nome *</label>
+                                <input type="text" id="nome" name="nome" required
+                                    class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                            </div>
+                            <div>
+                                <label for="cognome" class="block text-sm font-medium text-gray-700 mb-1">Cognome *</label>
+                                <input type="text" id="cognome" name="cognome" required
+                                    class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email *</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                        </div>
+
+                        <div>
+                            <label for="telefono" class="block text-sm font-medium text-gray-700 mb-1">Telefono (opzionale)</label>
+                            <input type="tel" id="telefono" name="telefono"
+                                class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                        </div>
+
+                        <div>
+                            <label for="motivo" class="block text-sm font-medium text-gray-700 mb-1">Motivo del contatto *</label>
+                            <select id="motivo" name="motivo" required
+                                class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                                <option value="">Seleziona un'opzione</option>
+                                <option value="consulenza-individuale">Consulenza individuale</option>
+                                <option value="terapia-coppia">Terapia di coppia</option>
+                                <option value="informazioni">Richiesta informazioni</option>
+                                <option value="altro">Altro</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="modalita" class="block text-sm font-medium text-gray-700 mb-1">Preferenza modalità *</label>
+                            <select id="modalita" name="modalita" required
+                                class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                                <option value="">Seleziona un'opzione</option>
+                                <option value="online">Online</option>
+                                <option value="presenza">In presenza</option>
+                                <option value="indifferente">Indifferente</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="disponibilita" class="block text-sm font-medium text-gray-700 mb-1">Disponibilità oraria</label>
+                            <input type="text" id="disponibilita" name="disponibilita" placeholder="es. lun-ven, mattina o pomeriggio, 10-13"
+                                class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                        </div>
+
+                        <div>
+                            <label for="messaggio" class="block text-sm font-medium text-gray-700 mb-1">Messaggio *</label>
+                            <textarea id="messaggio" name="messaggio" rows="4" required
+                                placeholder="Descrivi brevemente il motivo del contatto..."
+                                class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition resize-none"></textarea>
+                        </div>
+
+                        <div class="flex items-start gap-2">
+                            <input type="checkbox" id="privacy" name="privacy" required
+                                class="mt-1 w-4 h-4 text-primary border-gray-300 rounded focus:ring-primary">
+                            <label for="privacy" class="text-sm text-gray-600">
+                                Acconsento al trattamento dei miei dati personali secondo la normativa sulla privacy (GDPR) *
+                            </label>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-primary hover:bg-primary/90 text-white px-8 py-3.5 rounded-full font-medium transition shadow-lg hover:shadow-xl">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Invia richiesta
+                        </button>
+
+                        <p class="text-sm text-gray-500 text-center">* Campi obbligatori</p>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-6">
+                    <div class="bg-gradient-to-br from-primary to-primary/80 text-white p-8 rounded-2xl">
+                        <h3 class="text-xl font-semibold mb-6">Informazioni di contatto</h3>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium mb-1">Telefono</p>
+                                    <a href="tel:+393331234567" class="hover:underline">+39 333 123 4567</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium mb-1">Email</p>
+                                    <a href="mailto:info@alessandrodonadio.it" class="hover:underline break-all">info@alessandrodonadio.it</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium mb-1">Studio</p>
+                                    <p>Via Roma 123<br>10100 Torino (TO)</p>
+                                    <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+                                        class="inline-block mt-2 text-sm hover:underline">
+                                        <i class="fas fa-external-link-alt mr-1"></i>
+                                        Visualizza su mappa
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-neutral p-8 rounded-2xl">
+                        <h3 class="text-lg font-semibold text-dark mb-4">Orari di ricevimento</h3>
+                        <div class="space-y-2 text-gray-700">
+                            <div class="flex justify-between">
+                                <span>Lunedì - Venerdì:</span>
+                                <span class="font-medium">9:00 - 19:00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Sabato:</span>
+                                <span class="font-medium">Su appuntamento</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Domenica:</span>
+                                <span class="font-medium">Chiuso</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-600 mt-4">
+                            <i class="fas fa-info-circle mr-1"></i>
+                            Gli appuntamenti sono solo su prenotazione
+                        </p>
+                    </div>
+
+                    <div class="bg-accent/30 p-6 rounded-2xl border-l-4 border-primary">
+                        <h4 class="font-semibold text-dark mb-2 flex items-center gap-2">
+                            <i class="fas fa-lightbulb text-primary"></i>
+                            Nota importante
+                        </h4>
+                        <p class="text-sm text-gray-700">
+                            Ti risponderò entro 24-48 ore lavorative. In caso di urgenza, contattami telefonicamente durante gli orari di ricevimento.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Alessandro Donadio</h3>
+                    <p class="text-gray-300 text-sm mb-2">
+                        Psicologo e Psicoterapeuta<br>
+                        Orientamento Cognitivo-Comportamentale
+                    </p>
+                    <p class="text-gray-400 text-sm">
+                        Iscrizione Ordine degli Psicologi<br>
+                        Regione Piemonte N. 8940
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Link utili</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#chi-sono" class="text-gray-300 hover:text-white transition">Chi sono</a></li>
+                        <li><a href="#aree-intervento" class="text-gray-300 hover:text-white transition">Aree di intervento</a></li>
+                        <li><a href="#percorsi" class="text-gray-300 hover:text-white transition">Percorsi</a></li>
+                        <li><a href="#contatti" class="text-gray-300 hover:text-white transition">Contatti</a></li>
+                        <li><a href="#privacy" class="text-gray-300 hover:text-white transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contatti</h3>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><i class="fas fa-phone mr-2"></i>+39 333 123 4567</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@alessandrodonadio.it</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Via Roma 123, 10100 Torino</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2025 Alessandro Donadio - Psicoterapeuta. Tutti i diritti riservati.</p>
+                <p class="mt-2">P.IVA: 12345678901 | Codice deontologico: <a href="https://www.psy.it" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Ordine degli Psicologi</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full shadow-2xl transform transition-all">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-check text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-dark mb-2">Messaggio inviato!</h3>
+                <p class="text-gray-600 mb-6">
+                    Grazie per avermi contattato. Ti risponderò entro 24-48 ore lavorative.
+                </p>
+                <button id="close-modal" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full font-medium transition">
+                    Chiudi
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" class="hidden fixed bottom-8 right-8 bg-primary hover:bg-primary/90 text-white w-12 h-12 rounded-full shadow-lg hover:shadow-xl transition z-40">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
